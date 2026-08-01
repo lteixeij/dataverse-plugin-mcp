@@ -1,0 +1,17 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# .NET plugin projects generated under plugins/
+plugins/**/bin/
+plugins/**/obj/
+plugins/**/*.snk
+
+# OS / editor
+.vscode/
+*.log
+
+# Local scratch
+_pac_test/
+_sign_test/
