@@ -3,10 +3,9 @@
 __pycache__/
 *.pyc
 
-# .NET plugin projects generated under plugins/
-plugins/**/bin/
-plugins/**/obj/
-plugins/**/*.snk
+# Local .NET plugin projects generated/registered via create_plugin_project()
+# (tied to your own Dataverse environment -- not meant to be published)
+plugins/
 
 # OS / editor
 .vscode/
