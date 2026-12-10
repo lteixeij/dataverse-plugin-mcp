@@ -1,5 +1,9 @@
 # Dataverse Plugin MCP
 
+[![PyPI version](https://badge.fury.io/py/dataverse-plugin-mcp.svg)](https://pypi.org/project/dataverse-plugin-mcp/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 An [MCP](https://modelcontextprotocol.io) server that lets an AI assistant (Claude, etc.) scaffold, build, register, query, and diagnose **Microsoft Dataverse (Power Platform / Dynamics 365) plug-ins** directly from a conversation — no need to leave the editor to open the Plugin Registration Tool or hand-write Web API calls.
 
 Instead of reimplementing the registration logic from scratch, this MCP orchestrates tools you already use and already have authenticated on your machine:
@@ -32,13 +36,39 @@ The server never stores or asks for credentials — it always delegates to these
 
 ## Installation
 
+### From PyPI
+
 ```bash
-git clone https://github.com/lucasjesus0311/dataverse-plugin-mcp.git
+pip install dataverse-plugin-mcp
+```
+
+Run the server (stdio transport, for MCP clients):
+
+```bash
+python -m dataverse_plugins_server
+```
+
+Or run it without installing, with [uv](https://docs.astral.sh/uv/):
+
+```bash
+uvx --from dataverse-plugin-mcp python -m dataverse_plugins_server
+```
+
+### From source
+
+```bash
+git clone https://github.com/lteixeij/dataverse-plugin-mcp.git
 cd dataverse-plugin-mcp
 uv sync
 ```
 
 ### Configure in Claude Code
+
+```bash
+claude mcp add dataverse-plugins -- uvx --from dataverse-plugin-mcp python -m dataverse_plugins_server
+```
+
+Or, from a local clone:
 
 ```bash
 claude mcp add dataverse-plugins -- uv --directory "PATH/TO/dataverse-plugin-mcp" run dataverse_plugins_server.py
