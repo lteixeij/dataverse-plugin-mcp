@@ -1,5 +1,7 @@
 # Dataverse Plugin MCP
 
+<!-- mcp-name: io.github.lteixeij/dataverse-plugin-mcp -->
+
 [![PyPI version](https://badge.fury.io/py/dataverse-plugin-mcp.svg)](https://pypi.org/project/dataverse-plugin-mcp/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
