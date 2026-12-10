@@ -24,4 +24,4 @@ classifiers = [
 dependencies = ["mcp[cli]<2.0"]
 
 [project.urls]
-Repository = "https://github.com/lucasjesus0311/dataverse-plugin-mcp"
+Repository = "https://github.com/lteixeij/dataverse-plugin-mcp"
