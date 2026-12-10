@@ -5,8 +5,13 @@
 [![PyPI version](https://badge.fury.io/py/dataverse-plugin-mcp.svg)](https://pypi.org/project/dataverse-plugin-mcp/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Dataverse Plugin MCP server](https://glama.ai/mcp/servers/lteixeij/dataverse-plugin-mcp/badges/score.svg)](https://glama.ai/mcp/servers/lteixeij/dataverse-plugin-mcp)
 
 An [MCP](https://modelcontextprotocol.io) server that lets an AI assistant (Claude, etc.) scaffold, build, register, query, and diagnose **Microsoft Dataverse (Power Platform / Dynamics 365) plug-ins** directly from a conversation — no need to leave the editor to open the Plugin Registration Tool or hand-write Web API calls.
+
+## Try it on Glama
+
+Browse the server's tools and check its quality score on [Glama](https://glama.ai/mcp/servers/lteixeij/dataverse-plugin-mcp), and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 Instead of reimplementing the registration logic from scratch, this MCP orchestrates tools you already use and already have authenticated on your machine:
 
